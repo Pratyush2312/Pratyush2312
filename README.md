@@ -10,12 +10,12 @@
 
 </div>
 
-## 👨‍💻 About me
+## About me
 
-- 🎓 B.Tech in Computer Science, Techno International New Town
-- 🎯 Looking for fresher frontend / full-stack roles
+- B.Tech in Computer Science
+- Looking for fresher full-stack roles
 
-## 🛠️ Tech stack
+## Tech stack
 
 <div align="center">
 
@@ -25,7 +25,7 @@
 
 </div>
 
-## 📊 GitHub stats
+## GitHub stats
 
 <div align="center">
 
@@ -37,7 +37,7 @@
 
 </div>
 
-## 🐍 Contribution snake
+## Contribution snake
 
 <div align="center">
 
